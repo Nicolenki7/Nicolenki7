@@ -1,52 +1,39 @@
-# Hola, soy Nicolas Zalazar 👋
+## Hola, soy Nicolás Zalazar 👋
 
+**[Work Hub · Data Ops — 8 dashboards interactivos auditados →](https://work-hub-data-ops.pages.dev/)**
 **[Portfolio · casos, informes y dashboards →](https://nicolenki7.github.io/Portfolio/)**
 
-**Data Engineer · Analytics · BI — Microsoft Fabric, Snowflake, Python**  
-📍 Mallorca, Spain · BI/Data consultant at Lumo Digital Solutions · Studying **Bachelor in Computer Science** at UDDI (Universidad Europea group)
+**BI / Data Engineering · Microsoft Fabric DP-600 · SQL · Python · Power BI**
 
-I build data platforms and analytics that turn data into decisions: Data Mesh on Microsoft Fabric, medallion architectures, Snowflake, Python and Power BI.
+📍 Felanitx, Mallorca · remoto España/UE · Bachelor en Informática en curso, UDDI Universidad Europea Online
 
----
+Construyo pipelines y modelos de datos reproducibles que terminan en una decisión:
+modelado dimensional, arquitectura medallion, calidad de datos y tests de contrato.
+Mi prueba es pública y se puede regenerar desde el repo, no es una captura.
 
-### What I'm focused on
-- **Data engineering & analytics** — medallion architectures, Fabric, Snowflake, ETL/ELT, Power BI  
-- **Applied ML** — churn, credit risk, sentiment, fraud signals  
-- **AI agents** — automating research, reporting, and ops workflows  
-- **Systems** — Linux, networking and the infrastructure that keeps a pipeline running
+**Stack actual:** DuckDB · Python · SQL · n8n · Supabase · GitHub Actions
+**Arquitectura de referencia DP-600:** Microsoft Fabric · Power BI · SQL Server
 
-### Certifications
-Google Data Analytics · **DP-600** Microsoft Fabric Analytics Engineer · **AI-900** Azure AI Fundamentals
+Antes del dato, años de night audit y operaciones hoteleras (Mews, Avalon, Opera):
+reconciliación de ingresos, incidencias y contexto de negocio real.
+Lumo Digital Solutions es mi proyecto personal de soluciones web y de datos.
 
----
+### Certificaciones
+**DP-600** Microsoft Fabric Analytics Engineer (hasta feb 2028) · Google Data Analytics · AI-900 Azure AI Fundamentals
 
-### Featured projects
+### Proyectos destacados
+Los 8 dashboards del Work Hub (Global Store, Energía-clima ES, Churn Telco, Olist,
+AdTech, Data Mesh Logística, Query templates y Mi stack), con lakehouse, pipeline,
+modelo semántico y código ETL expuesto en cada uno.
 
-Every project below ships an **interactive report** (link in the repo header and in its README) that is rebuilt from a CSV committed to the repo — so any figure can be traced back to a file and regenerated, not just screenshotted.
+- **Olist e-commerce** — 99.441 pedidos, modelado y joins auditados
+- **Global Store retail** — 9.800 líneas, esquema estrella y riesgo de envío
+- **Churn Telco** — 7.043 clientes, churn por segmentos
 
-| Project | Stack | What it shows | Report |
-| :--- | :--- | :--- | :--- |
-| [AdTech-Fraud-Detection-Platform](https://github.com/Nicolenki7/AdTech-Fraud-Detection-Platform) | Snowflake · Snowpark · Streamlit | End-to-end fraud detection at scale | [report](https://nicolenki7.github.io/AdTech-Fraud-Detection-Platform/report.html) |
-| [Tech_GlobalStore_Retail_Analysis-Fabric](https://github.com/Nicolenki7/Tech_GlobalStore_Retail_Analysis-Fabric) | Fabric · PySpark · Power BI | Retail star schema + BI | [report](https://nicolenki7.github.io/Tech_GlobalStore_Retail_Analysis-Fabric/report.html) |
-| [Olist_E-commerce-Microsoft-Fabric-Project](https://github.com/Nicolenki7/Olist_E-commerce-Microsoft-Fabric-Project) | Fabric · Power Query M · Power BI | 98k orders, 13.5M R$ of GMV | [report](https://nicolenki7.github.io/Olist_E-commerce-Microsoft-Fabric-Project/report.html) |
-| [Crypto_Medallion_Analytics](https://github.com/Nicolenki7/Crypto_Medallion_Analytics) | Fabric · Medallion | Crypto pipelines & dashboards | [report](https://nicolenki7.github.io/Crypto_Medallion_Analytics/report.html) |
-| [etf-market-terminal](https://github.com/Nicolenki7/etf-market-terminal) | Python · Streamlit | ETF terminal over committed monthly closes | [report](https://nicolenki7.github.io/etf-market-terminal/report.html) |
-| [ETL_Egatur_INE_Esp](https://github.com/Nicolenki7/ETL_Egatur_INE_Esp) | Python · Pandas | Tourism spend ETL (INE / EGATUR) | [report](https://nicolenki7.github.io/ETL_Egatur_INE_Esp/report.html) |
-| [Customer-Churn-Project](https://github.com/Nicolenki7/Customer-Churn-Project) | Python · scikit-learn | Churn drivers and retention levers | [report](https://nicolenki7.github.io/Customer-Churn-Project/report.html) |
-| [Customer-Sentiment-Analysis](https://github.com/Nicolenki7/Customer-Sentiment-Analysis-Product-Improvement-Drivers) | Python · VADER | 100k reviews prioritised | [report](https://nicolenki7.github.io/Customer-Sentiment-Analysis-Product-Improvement-Drivers/report.html) |
+15 repositorios públicos en total, recogidos en el portfolio.
 
-There are eleven of them in total, also collected on my [portfolio site](https://nicolenki7.github.io/Portfolio/).
-
-More on my [GitHub repos](https://github.com/Nicolenki7?tab=repositories)
+### Idiomas
+Español nativo · Portugués C1 · Inglés B2 · Francés B1
 
 ---
-
-### Stack
-`Python` `SQL` `Microsoft Fabric` `Snowflake` `PySpark` `Power BI` `Streamlit` `Pandas` `scikit-learn` `Git` `Docker` *(learning)* `Linux`
-
-### Currently
-Deepening Fabric and Snowflake work, publishing it with reproducible reports, and exploring **AI agents** for real workflows.
-
----
-
-📬 Reach me via GitHub or email on my profile · Open to junior data and analytics roles (remote or hybrid, EU)
+📬 zalazarn046@gmail.com · Abierto a BI/Data Engineering en remoto (España/UE), disponibilidad inmediata
