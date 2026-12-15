@@ -3,16 +3,16 @@
 **[Work Hub · Data Ops — 8 dashboards interactivos auditados →](https://work-hub-data-ops.pages.dev/)**
 **[Portfolio · casos, informes y dashboards →](https://nicolenki7.github.io/Portfolio/)**
 
-**BI / Data Engineering · Microsoft Fabric DP-600 · SQL · Python · Power BI**
+**Nicolás Zalazar — BI/Data Engineering · Microsoft Fabric DP-600 (to Feb 2028) · SQL Python Power BI**
 
-📍 Felanitx, Mallorca · remoto España/UE · Bachelor en Informática en curso, UDDI Universidad Europea Online
+📍 Felanitx · remote Spain/EU · Bachelor en Informática en curso, UDDI Universidad Europea Online
 
 Construyo pipelines y modelos de datos reproducibles que terminan en una decisión:
 modelado dimensional, arquitectura medallion, calidad de datos y tests de contrato.
 Mi prueba es pública y se puede regenerar desde el repo, no es una captura.
 
-**Stack actual:** DuckDB · Python · SQL · n8n · Supabase · GitHub Actions
-**Arquitectura de referencia DP-600:** Microsoft Fabric · Power BI · SQL Server
+**Stack actual:** DuckDB · Python · SQL · GitHub Actions
+**Arquitectura de referencia DP-600:** Microsoft Fabric · Power BI · SQL Server (Fabric trial expired; referencia de arquitectura, no entorno en vivo)
 
 Antes del dato, años de night audit y operaciones hoteleras (Mews, Avalon, Opera):
 reconciliación de ingresos, incidencias y contexto de negocio real.
@@ -26,14 +26,18 @@ Los 8 dashboards del Work Hub (Global Store, Energía-clima ES, Churn Telco, Oli
 AdTech, Data Mesh Logística, Query templates y Mi stack), con lakehouse, pipeline,
 modelo semántico y código ETL expuesto en cada uno.
 
-- **Olist e-commerce** — 99.441 pedidos, modelado y joins auditados
+- **Olist e-commerce** — 99.441 pedidos en el dataset, 98.199 analizados, modelado y joins auditados
 - **Global Store retail** — 9.800 líneas, esquema estrella y riesgo de envío
 - **Churn Telco** — 7.043 clientes, churn por segmentos
 
-15 repositorios públicos en total, recogidos en el portfolio.
+15 repositorios activos + 8 archivados, recogidos en el portfolio.
 
 ### Idiomas
 Español nativo · Portugués C1 · Inglés B2 · Francés B1
 
 ---
 📬 zalazarn046@gmail.com · Abierto a BI/Data Engineering en remoto (España/UE), disponibilidad inmediata
+
+---
+**Nicolás Zalazar — BI/Data Engineering · Microsoft Fabric DP-600 (to Feb 2028) · SQL Python Power BI**
+Felanitx · remote Spain/EU · [Work Hub](https://work-hub-data-ops.pages.dev/) · [Portfolio](https://nicolenki7.github.io/Portfolio/) · [LinkedIn](https://www.linkedin.com/in/nicolas-zalazar-63340923a) · zalazarn046@gmail.com
