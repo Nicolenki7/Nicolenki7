@@ -30,7 +30,7 @@ modelo semántico y código ETL expuesto en cada uno.
 - **Global Store retail** — 9.800 líneas, esquema estrella y riesgo de envío
 - **Churn Telco** — 7.043 clientes, churn por segmentos
 
-15 repositorios activos + 8 archivados, recogidos en el portfolio.
+Repositorios: 20 públicos: 15 activos y 5 archivados, recogidos en el portfolio.
 
 ### Idiomas
 Español nativo · Portugués C1 · Inglés B2 · Francés B1
