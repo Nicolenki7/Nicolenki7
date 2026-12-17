@@ -1,6 +1,6 @@
 ## Hola, soy Nicolás Zalazar 👋
 
-**[Work Hub · Data Ops — 8 dashboards interactivos auditados →](https://work-hub-data-ops.pages.dev/)**
+**[Work Hub · Data Ops — 8 dashboards interactivos auditados · 13 proyectos de datos →](https://work-hub-data-ops.pages.dev/)**
 **[Portfolio · casos, informes y dashboards →](https://nicolenki7.github.io/Portfolio/)**
 
 **Nicolás Zalazar — BI/Data Engineering · Microsoft Fabric DP-600 (to Feb 2028) · SQL Python Power BI**
@@ -33,7 +33,7 @@ modelo semántico y código ETL expuesto en cada uno.
 Repositorios: 20 públicos: 15 activos y 5 archivados, recogidos en el portfolio.
 
 ### Idiomas
-Español nativo · Portugués C1 · Inglés B2 · Francés B1
+Español nativo · Portugués C1 · Inglés B2 certificado · Francés B1
 
 ---
 📬 zalazarn046@gmail.com · Abierto a BI/Data Engineering en remoto (España/UE), disponibilidad inmediata
