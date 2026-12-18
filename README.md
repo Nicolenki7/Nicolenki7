@@ -11,7 +11,7 @@ Construyo pipelines y modelos de datos reproducibles que terminan en una decisi�
 modelado dimensional, arquitectura medallion, calidad de datos y tests de contrato.
 Mi prueba es pública y se puede regenerar desde el repo, no es una captura.
 
-**Stack actual:** DuckDB · Python · SQL · GitHub Actions
+**Stack actual:** DuckDB · Python · SQL · dbt-duckdb (Olist: 9 modelos, 17 tests) · GitHub Actions · n8n · Supabase  **En adopción:** Apache Airflow
 **Arquitectura de referencia DP-600:** Microsoft Fabric · Power BI · SQL Server (Fabric trial expired; referencia de arquitectura, no entorno en vivo)
 
 Antes del dato, años de night audit y operaciones hoteleras (Mews, Avalon, Opera):
@@ -26,7 +26,7 @@ Los 8 dashboards del Work Hub (Global Store, Energía-clima ES, Churn Telco, Oli
 AdTech, Data Mesh Logística, Query templates y Mi stack), con lakehouse, pipeline,
 modelo semántico y código ETL expuesto en cada uno.
 
-- **Olist e-commerce** — 99.441 pedidos en el dataset, 98.199 analizados, modelado y joins auditados
+- **Olist e-commerce** — 99.441 pedidos en el dataset, 98.199 analizados, modelado dbt-duckdb (9 modelos, 17 tests) y joins auditados
 - **Global Store retail** — 9.800 líneas, esquema estrella y riesgo de envío
 - **Churn Telco** — 7.043 clientes, churn por segmentos
 
